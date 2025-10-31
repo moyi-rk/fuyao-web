@@ -1,0 +1,92 @@
+// Card 基础样式
+.card {
+  @apply bg-white dark:bg-gray-800;
+  @apply rounded-lg shadow-md;
+  @apply border border-gray-200 dark:border-gray-700;
+  @apply p-6;
+  @apply transition-all duration-200;
+}
+
+// Card 变体 - 不同的阴影等级
+.elevated {
+  @apply shadow-lg;
+}
+
+.flat {
+  @apply shadow-none;
+}
+
+.outlined {
+  @apply shadow-none border-2;
+}
+
+// Card 尺寸变体
+.sm {
+  @apply p-4;
+}
+
+.md {
+  @apply p-6;
+}
+
+.lg {
+  @apply p-8;
+}
+
+// Hover 效果
+.hoverable {
+  @apply cursor-pointer;
+  @apply hover:shadow-lg hover:scale-[1.02];
+  @apply active:scale-[0.98];
+}
+
+// Card Header
+.header {
+  @apply mb-4 pb-4;
+  @apply border-b border-gray-200 dark:border-gray-700;
+}
+
+.title {
+  @apply text-xl font-semibold;
+  @apply text-gray-900 dark:text-white;
+}
+
+.subtitle {
+  @apply text-sm text-gray-500 dark:text-gray-400;
+  @apply mt-1;
+}
+
+// Card Content
+.content {
+  @apply text-gray-700 dark:text-gray-300;
+}
+
+// Card Footer
+.footer {
+  @apply mt-4 pt-4;
+  @apply border-t border-gray-200 dark:border-gray-700;
+  @apply flex items-center justify-between;
+}
+
+@reference 'tailwindcss';
+// Card Actions
+.actions {
+  @apply flex gap-2;
+}
+
+// 可点击的卡片
+.clickable {
+  @apply cursor-pointer;
+  @apply hover:border-blue-500 dark:hover:border-blue-400;
+  @apply transition-colors duration-200;
+}
+
+// Loading 状态
+.loading {
+  @apply animate-pulse;
+}
+
+// 禁用状态
+.disabled {
+  @apply opacity-50 cursor-not-allowed;
+}

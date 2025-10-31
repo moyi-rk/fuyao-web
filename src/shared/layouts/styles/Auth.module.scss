@@ -1,0 +1,40 @@
+@reference 'tailwindcss';
+.container {
+  @apply flex h-[100%];
+}
+
+.branding {
+  @apply hidden lg:flex lg:flex-1 bg-gradient-to-br from-purple-600 to-indigo-700 items-center justify-center p-10;
+}
+
+.brandingContent {
+  @apply max-w-lg text-white;
+}
+
+.title {
+  @apply text-5xl font-bold mb-6 ;
+}
+
+.subtitle {
+  @apply text-xl leading-relaxed opacity-90;
+}
+
+.features {
+  @apply mt-8 space-y-4;
+}
+
+.featureItem {
+  @apply flex items-center space-x-3;
+}
+
+.featureIcon {
+  @apply flex-shrink-0 w-8 h-8 bg-white/20 rounded-full flex items-center justify-center;
+}
+
+.formWrapper {
+  @apply flex flex-1 items-center justify-center p-10 bg-gray-50 dark:bg-gray-900;
+}
+
+.formContainer {
+  @apply w-full max-w-md;
+}

@@ -1,0 +1,12 @@
+@reference 'tailwindcss';
+.layout {
+  display: flex;
+  height: 100%;
+  background-color: rgb(243, 244, 246);
+  color: inherit;
+
+  :global(.dark) & {
+    background-color: rgb(17, 24, 39);
+    color: white;
+  }
+}

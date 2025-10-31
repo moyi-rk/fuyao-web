@@ -1,0 +1,35 @@
+# 忽略以下文件和目录
+ # 忽略Node.js依赖模块目录
+node_modules/
+dist/
+/coverage/
+# 忽略打包输出目录，通常是打包后的生产文件
+.cache/
+ # 忽略开发工具生成的缓存文件目录
+
+# OS
+.DS_Store
+
+# local env files
+.env
+.env.*.local
+
+# Log files
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Editor directories and files
+.idea
+.vscode
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+*.tgz
+*.zip
+*.rar
+*.7z

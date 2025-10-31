@@ -1,0 +1,125 @@
+@reference 'tailwindcss';
+.sidebar {
+  @apply fixed top-0 h-screen bg-gray-800 text-white transition-all duration-300 ease-in-out flex flex-col z-30 border-r border-gray-700 lg:sticky;
+
+  &.collapsed {
+    @apply w-20;
+  }
+
+  &.expanded {
+    @apply w-64;
+  }
+
+  &.open {
+    @apply transform translate-x-0;
+  }
+
+  &.closed {
+    @apply transform -translate-x-full lg:transform-none;
+  }
+
+  :global(.dark) & {
+    @apply bg-gray-900;
+  }
+}
+
+.header {
+  @apply p-5 flex items-center justify-between border-b border-gray-700;
+}
+
+.logo {
+  @apply text-2xl font-bold;
+  /* Gradient text is not directly supported with @apply */
+  background: linear-gradient(to right, rgb(96, 165, 250), rgb(168, 85, 247));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.controls {
+  @apply flex items-center gap-2;
+}
+
+.iconButton {
+  @apply p-2 rounded-lg text-white hover:bg-gray-700;
+
+  &.desktopOnly {
+    @apply hidden lg:block;
+  }
+
+  &.mobileOnly {
+    @apply lg:hidden;
+  }
+
+  &.pinned {
+    @apply text-blue-400;
+  }
+}
+
+.icon {
+  @apply w-5 h-5 transition-transform duration-300;
+
+  &.rotated {
+    @apply transform rotate-180;
+  }
+}
+
+.nav {
+  @apply flex-1 p-4 overflow-y-auto;
+}
+
+.navList {
+  @apply list-none p-0 m-0 flex flex-col gap-2;
+}
+
+.navItem {
+  @apply flex items-center gap-3 px-4 py-3 rounded-lg transition-all duration-200 text-gray-300 no-underline;
+
+  &:hover {
+    @apply bg-gray-700 text-white;
+  }
+
+  &.active {
+    @apply bg-blue-600 text-white shadow-lg;
+  }
+
+  &.centered {
+    @apply justify-center;
+  }
+}
+
+.navIcon {
+  @apply text-xl flex-shrink-0;
+}
+
+.navLabel {
+  @apply font-medium;
+}
+
+.userSection {
+  @apply p-4 border-t border-gray-700;
+}
+
+.userInfo {
+  @apply flex items-center gap-3 mb-3;
+}
+
+.userInfoCentered {
+  @apply flex justify-center mb-3;
+}
+
+.avatar {
+  @apply w-10 h-10 rounded-full border-2 border-blue-500;
+}
+
+.userDetails {
+  @apply flex-1 min-w-0;
+}
+
+.userName {
+  @apply text-sm font-medium overflow-hidden text-ellipsis whitespace-nowrap;
+}
+
+.userEmail {
+  @apply text-xs text-gray-400 overflow-hidden text-ellipsis whitespace-nowrap;
+}

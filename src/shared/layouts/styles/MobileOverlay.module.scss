@@ -1,0 +1,4 @@
+@reference 'tailwindcss';
+.overlay {
+  @apply fixed inset-0 bg-black  z-20 lg:hidden;
+}

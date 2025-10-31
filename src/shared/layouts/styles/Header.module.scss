@@ -1,0 +1,72 @@
+@reference 'tailwindcss';
+.header {
+  @apply bg-white border-b border-gray-200 px-6 py-4 sticky top-0 z-10;
+
+  :global(.dark) & {
+    @apply bg-gray-800 border-gray-700;
+  }
+}
+
+.container {
+  @apply flex items-center justify-between;
+}
+
+.left {
+  @apply flex items-center gap-4;
+}
+
+.menuButton {
+  @apply p-2 rounded-lg lg:hidden text-gray-600 hover:bg-gray-100;
+
+  :global(.dark) & {
+    @apply text-gray-300 hover:bg-gray-700;
+  }
+}
+
+.menuIcon {
+  @apply w-6 h-6;
+}
+
+.title {
+  @apply text-2xl font-semibold text-gray-800;
+
+  :global(.dark) & {
+    @apply text-white;
+  }
+}
+
+.right {
+  @apply flex items-center gap-4;
+}
+
+.iconButton {
+  @apply p-2 rounded-lg bg-gray-100 hover:bg-gray-200 relative;
+
+  :global(.dark) & {
+    @apply bg-gray-700 hover:bg-gray-600;
+  }
+}
+
+.buttonIcon {
+  @apply text-xl block;
+}
+
+.notificationBadge {
+  @apply absolute top-1 right-1 w-2 h-2 bg-red-500 rounded-full;
+}
+
+.userMenu {
+  @apply hidden sm:flex items-center gap-3;
+}
+
+.userAvatar {
+  @apply w-9 h-9 rounded-full border-2 border-blue-500;
+}
+
+.userName {
+  @apply text-sm font-medium text-gray-700;
+
+  :global(.dark) & {
+    @apply text-gray-300;
+  }
+}
